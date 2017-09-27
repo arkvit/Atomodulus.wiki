@@ -1,7 +1,7 @@
 # Version Roadmap
 
 
-Version 1.0.0
+**Major Version 1.0.0**
 
 Core Library
 * Local IPC Server / Client classes
